@@ -1,0 +1,38 @@
+{
+  "header": {
+    "partnerId": "PARTNER-B",
+    "transactionId": "TXN-B-20240115-001",
+    "messageType": "CREATE",
+    "timestamp": "2024-01-15T11:00:00",
+    "correlationId": "CORR-B-20240115-001",
+    "sourceSystem": "PARTNER_B_SYSTEM",
+    "version": "1.0",
+    "priority": "MEDIUM"
+  },
+  "clientId": "CLIENT-987654321",
+  "clientName": "XYZ International Ltd",
+  "clientTaxId": "TAX-987654321",
+  "bankAccountIban": "GB82WEST12345698765432",
+  "bankAccountBic": "WESTGB22",
+  "bankName": "Westminster Bank",
+  "earmarkAmount": 75000.00,
+  "baseCurrency": "GBP",
+  "exchangeRate": 1.2500,
+  "transactionCurrency": "USD",
+  "valueDate": "2024-01-16",
+  "settlementDate": "2024-01-17",
+  "earmarkReference": "EAR-B-20240115-001",
+  "earmarkPurpose": "INVESTMENT_FUNDING",
+  "earmarkSubPurpose": "CAPITAL_EXPENDITURE",
+  "regulatoryCode": "REG-UK-2024-001",
+  "complianceFlag": "COMPLIANT",
+  "complianceNotes": "All compliance checks passed",
+  "regionCode": "EMEA",
+  "countryCode": "GB",
+  "processingStatus": "PENDING",
+  "processedBy": null,
+  "processedAt": null,
+  "additionalInfo": "{\"regulatory\":\"FCA\",\"jurisdiction\":\"UK\"}"
+}
+
+

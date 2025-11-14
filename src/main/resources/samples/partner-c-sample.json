@@ -1,0 +1,38 @@
+{
+  "header": {
+    "partnerId": "PARTNER-C",
+    "transactionId": "TXN-C-20240115-001",
+    "messageType": "CREATE",
+    "timestamp": "2024-01-15T12:00:00",
+    "correlationId": "CORR-C-20240115-001",
+    "sourceSystem": "PARTNER_C_SYSTEM",
+    "version": "1.0",
+    "priority": "HIGH"
+  },
+  "merchantId": "MERCHANT-555666777",
+  "merchantName": "Global Retail Chain",
+  "merchantCategoryCode": "5411",
+  "paymentMethod": "CARD",
+  "paymentInstrument": "CREDIT_CARD",
+  "cardNumberMasked": "4532****1234",
+  "cardType": "VISA",
+  "paymentAmount": 2500.00,
+  "paymentCurrency": "EUR",
+  "authorizationAmount": 2500.00,
+  "authorizationCode": "AUTH-20240115-001",
+  "authorizationDate": "2024-01-15T12:00:00",
+  "transactionId": "TXN-C-20240115-001",
+  "terminalId": "TERM-001",
+  "earmarkReason": "FRAUD_PREVENTION",
+  "earmarkSubReason": "SUSPICIOUS_ACTIVITY",
+  "riskLevel": "MEDIUM",
+  "riskScore": 65.5,
+  "fraudCheckStatus": "PASSED",
+  "fraudCheckNotes": "Risk score within acceptable limits",
+  "channel": "ONLINE",
+  "transactionStatus": "AUTHORIZED",
+  "reversalIndicator": "N",
+  "originalTransactionRef": null
+}
+
+

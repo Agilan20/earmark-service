@@ -1,0 +1,35 @@
+{
+  "header": {
+    "partnerId": "PARTNER-A",
+    "transactionId": "TXN-A-20240115-002",
+    "messageType": "CLOSE",
+    "timestamp": "2024-01-15T14:30:00",
+    "correlationId": "CORR-A-20240115-002",
+    "sourceSystem": "PARTNER_A_SYSTEM",
+    "version": "1.0",
+    "priority": "HIGH"
+  },
+  "accountNumber": "ACC-1234567890",
+  "accountHolderName": "ABC Corporation",
+  "accountType": "CORPORATE",
+  "transactionAmount": 50000.00,
+  "currencyCode": "USD",
+  "transactionDate": "2024-01-15",
+  "transactionReference": "REF-A-20240115-002",
+  "earmarkType": "BUDGET_ALLOCATION",
+  "earmarkCategory": "PROJECT_FUNDING",
+  "description": "Q1 Project Funding Closure",
+  "memo": "Closing budget allocation for Q1 projects",
+  "businessUnit": "BU-FINANCE",
+  "departmentCode": "DEPT-001",
+  "costCenter": "CC-2024-001",
+  "projectCode": "PROJ-2024-Q1",
+  "approvalNumber": "APP-2024-002",
+  "approverId": "APPROVER-001",
+  "approvalDate": "2024-01-15T14:00:00",
+  "status": "CLOSED",
+  "externalReference": "EXT-REF-002",
+  "metadata": "{\"source\":\"manual\",\"region\":\"US\",\"closureReason\":\"project_completed\"}"
+}
+
+
